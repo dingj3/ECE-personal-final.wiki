@@ -29,43 +29,43 @@ There is also a speaker to perform when user want to give a notation to surround
     char opt = 'w' ; 
     void setup()
     {  
-  Serial.begin(9600);
-  pinMode(pinI1,OUTPUT);       
-  pinMode(pinI2,OUTPUT);
-  //pinMode(speedpin,OUTPUT);
+      Serial.begin(9600);
+      pinMode(pinI1,OUTPUT);       
+      pinMode(pinI2,OUTPUT);
+      //pinMode(speedpin,OUTPUT);
   
-  pinMode(pinI3,OUTPUT);      
-  pinMode(pinI4,OUTPUT);
- // pinMode(speedpin1,OUTPUT);
-}
+      pinMode(pinI3,OUTPUT);      
+      pinMode(pinI4,OUTPUT);
+     // pinMode(speedpin1,OUTPUT);
+    }
  
  
-void loop()
-{
- // EthernetClient client=server.available();
- // if(client){
- //   String clientMsg="";
- //   while(client.connected()){
- //     if(client.available()){  
-  //    opt=client.read();
-  //    Serial.println(opt);
-  //      }
- //   }
-//  }
- // delay(1);
- // client.stop();
-
-  delay(1000);
-  if(Serial.available() > 0) {
-  Serial.println("enter number");
- opt = Serial.read();
- }
-    switch(opt)
+    void loop()
     {
-      case 'w':
-        Straight(200);
-        break;
-      case 'a':
+     // EthernetClient client=server.available();
+     // if(client){
+     //   String clientMsg="";
+     //   while(client.connected()){
+     //     if(client.available()){  
+      //    opt=client.read();
+      //    Serial.println(opt);
+      //      }
+     //   }
+    //  }
+     // delay(1);
+     // client.stop();
+
+      delay(1000);
+      if(Serial.available() > 0) {
+      Serial.println("enter number");
+     opt = Serial.read();
+     }
+        switch(opt)
+        {
+          case 'w':
+            Straight(200);
+            break;
+          case 'a':
         zuozhuan(200);
         break;
       case 's':
@@ -88,14 +88,14 @@ void loop()
        break;
     }
     Serial.flush();
-}
+    }
  
   
 
- void Straight(int time)
- {
+     void Straight(int time)
+     {
      //analogWrite(speedpin,SPEED);
- //    analogWrite(speedpin1,SPEED);
+     //    analogWrite(speedpin1,SPEED);
      
      digitalWrite(pinI4,HIGH);
      digitalWrite(pinI3,LOW);
@@ -103,12 +103,12 @@ void loop()
      digitalWrite(pinI1,HIGH);
      digitalWrite(pinI2,LOW);     
      delay(time);
- }
+     }
  
  
- void youzhuan(int time)
- {
-   //  analogWrite(speedpin,SPEED);
+     void youzhuan(int time)
+     {
+     //  analogWrite(speedpin,SPEED);
     // analogWrite(speedpin1,SPEED);
      
      digitalWrite(pinI4,HIGH);
@@ -117,13 +117,13 @@ void loop()
      digitalWrite(pinI1,LOW);
      digitalWrite(pinI2,HIGH);     
      delay(time);
- }
+     }
  
  
- void zuozhuan(int time)
- {
-   //  analogWrite(speedpin,SPEED);
-   //  analogWrite(speedpin1,SPEED);
+     void zuozhuan(int time)
+     {
+     //  analogWrite(speedpin,SPEED);
+     //  analogWrite(speedpin1,SPEED);
      
      digitalWrite(pinI4,LOW);
      digitalWrite(pinI3,HIGH);
@@ -131,13 +131,13 @@ void loop()
      digitalWrite(pinI1,HIGH);
      digitalWrite(pinI2,LOW);     
      delay(time);
- }
+     }
  
  
- void Retreat(int time)
- {
-   //  analogWrite(speedpin,SPEED);
-   //  analogWrite(speedpin1,SPEED);
+     void Retreat(int time)
+     {
+     //  analogWrite(speedpin,SPEED);
+     //  analogWrite(speedpin1,SPEED);
      
      digitalWrite(pinI4,LOW );
      digitalWrite(pinI3,HIGH);
@@ -146,10 +146,10 @@ void loop()
      digitalWrite(pinI2,HIGH);
  
      delay(time);
- }
+     }
 
- void Stop(int time)
- {
+     void Stop(int time)
+    {
      digitalWrite(pinI4,LOW);
      digitalWrite(pinI3,LOW);
      
@@ -157,9 +157,9 @@ void loop()
      digitalWrite(pinI2,LOW);
      delay(time);
  
- }
- void sound(int time){
+     }
+     void sound(int time){
       tone(pinI5,3000);
       noTone(pinI5);
-  delay(time);
-  }
+      delay(time);
+      }
