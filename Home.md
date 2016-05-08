@@ -20,7 +20,7 @@ There is also a speaker to perform when user want to give a notation to surround
     //#define  speedpin1 6   
     //#define SPEED    150 
 
-
+    // this part is about the wiki module to make a connection to java program, since I deleted it , this part is          useless.
     //IPAddress serverIP(192,168,0,1);
     //int serverPort=1981;
     //EthernetServer server(serverPort);
@@ -240,3 +240,13 @@ There is also a speaker to perform when user want to give a notation to surround
         }
        }  
      }
+
+# building cost
+  The project started from april  to May, about one month.
+  arduino board package  $48.
+  4WD motor car with dual H bridge $60.
+
+
+#Citation
+https://processing.org/examples/button.html       // processing software use
+http://www.geek-workshop.com/thread-7297-1-1.html // java interaction with arduino
